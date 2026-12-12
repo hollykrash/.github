@@ -1,7 +1,3 @@
-![Language · Markdown](https://img.shields.io/badge/Language-Markdown-245D89?style=flat)
-![Platforms · GitHub](https://img.shields.io/badge/Platforms-GitHub-515761?style=flat)
-![Focus · Audio plugins](https://img.shields.io/badge/Focus-Audio%20plugins-256653?style=flat)
-
 [![Holly Krash by Stevie Krash](https://raw.githubusercontent.com/hollykrash/.github/main/profile/assets/holly-krash-banner.jpg)](https://hollykrash.com/)
 
 ## Analog soul. Digital freedom.
