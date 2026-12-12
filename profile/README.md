@@ -1,13 +1,13 @@
-[![Holly Krash — audio plugins by Stevie Krash](https://raw.githubusercontent.com/hollykrash/.github/main/profile/banner.svg)](https://hollykrash.com/)
+[![Holly Krash by Stevie Krash](https://raw.githubusercontent.com/hollykrash/.github/main/profile/assets/holly-krash-banner.jpg)](https://hollykrash.com/)
 
-## Holly Krash
+## Analog soul. Digital freedom.
 
-Audio plugins by **Stevie Krash** — filters, compressors and multi-effects built for the mix.
+Holly Krash makes audio plugins for producers and musicians. Behind them is [Stevie Krash](https://hollykrash.com/about/), a Portuguese DJ and producer who played drums and guitar in bands before taking his music to the clubs.
 
-- **Holly Sweep** — filter. The feel of a DJ mixer's filter in your DAW.
-- **Holly Stress** — compressor. Compression with attitude.
-- **Holly Cigar** — multi-effect. Clean guitar, long after midnight.
+You can hear both sides of that story in the tools we build. **Holly Sweep** brings the feel of a DJ mixer’s filter into your DAW. **Holly Cigar** is for the clean guitar part you’re still playing long after midnight.
 
-All three are coming soon.
+**[Explore the plugins](https://hollykrash.com/plugins/)** · [Artist Lab](https://hollykrash.com/artist-lab/) · [Installation & support](https://hollykrash.com/help/installation/)
 
-**[hollykrash.com](https://hollykrash.com/)** · [Plugins](https://hollykrash.com/plugins/) · [Artist Lab](https://hollykrash.com/artist-lab/) · [Support](https://hollykrash.com/help/installation/) · [support@hollykrash.com](mailto:support@hollykrash.com)
+### Listen to Stevie Krash
+
+[House Code mixes](https://soundcloud.com/steviekrash/sets/house-code-mixed-by-stevie) · [Spotify](https://open.spotify.com/artist/2zOpxf21yQ0GBN2yOXbjry) · [All artist links](https://linktr.ee/steviekrash)
